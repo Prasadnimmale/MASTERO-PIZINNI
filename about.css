@@ -1,0 +1,28 @@
+.about-page {
+  min-height: 100vh;
+  background: linear-gradient(to right, #ffecd2, #fcb69f);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-container {
+  background: white;
+  padding: 40px;
+  width: 70%;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.about-container h1 {
+  color: #e63946;
+  margin-bottom: 20px;
+}
+
+.about-container p {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #333;
+  line-height: 1.6;
+}

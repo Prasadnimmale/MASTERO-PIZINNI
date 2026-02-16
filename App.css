@@ -1,0 +1,285 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Montserrat", sans-serif;
+}
+
+.banner{
+    width: 100%;
+    height: 100vh;
+    background: url("./img/image-1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.banner_content{
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    position: relative;
+    color: #fff;
+}
+
+.container{
+    width: 1200px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.banner_text{
+    width: 500px;
+    
+}
+
+.banner_text h3{
+    font-size: 50px;
+}
+
+.banner_text h1{
+    font-size: 80px;
+    line-height: 100px;
+    font-weight: 900;
+    margin-top: 20px;
+}
+
+.banner_text p{
+    font-size: 25px;
+    font-weight: 400;
+    margin-top: 20px;
+}
+
+.navbar{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+    
+}
+
+.navbar_text{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+    width: 1200px;
+    margin: 0 auto;
+    
+}
+
+.logo img{
+    width: 80px;
+}
+
+.navbar_ul{
+    width: 60%;
+    display: flex;
+    list-style: none;
+    margin-left: auto;   
+    
+    
+}
+
+.navbar_ul li{
+    margin-left: 25px;
+    justify-content: flex-end;
+    
+    
+}
+
+.navbar_ul li a{
+    text-decoration: none;
+    color: white;
+    padding: 0 15px;
+    font-weight: 800;
+    text-transform: uppercase;
+    cursor: pointer;
+    
+}
+
+.banner_btn{
+    margin-top: 35px;
+}
+
+.btn{
+    text-decoration: none;
+    border: none;
+    outline: none;
+    color: #fff;
+    font-weight: 700;
+    border-radius: 30px;
+    font-size: 12px;
+    padding: 20px 40px;
+    cursor: pointer;
+}
+
+
+
+.btn-smart{
+    background-color: rgb(255,69,79);
+}
+
+.p-25{
+    padding: 45px;
+}
+
+.about{
+    padding: 80px 0;
+}
+
+.row{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.col-6{
+    width: 50%;
+}
+
+.col-3{
+    width:25%;
+}
+
+.col-4{
+    width: 33.33333333333333%;
+}
+
+.about h3{
+    color: rgba(37,37,37,0.7);
+    font-size: 30px;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+.about h1{
+    font-size: 40px;
+    color: #252525;
+    font-weight: 700;
+    line-height: 40px;
+    margin-bottom: 15px;
+}
+
+.about p{
+    font-size: 18px;
+    color: #8b8b8b;
+    font-weight: 300;
+}
+
+.about_btn{
+    margin-top: 35px;
+}
+
+.about_img{
+    width: 100%;
+    overflow: hidden;
+}
+
+.about_img img{
+    width: 100%;
+}
+
+.shop{
+    width: 100%;
+    height: 450px;
+    background: url("./img/image-1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+}
+
+.shop::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);   
+}
+
+.shop_text{
+    height: 450px;
+    width: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin: 0 auto;
+    color: white;
+}
+.shop_text h1{
+    font-size: 40px;
+    line-height: 60px;
+    font-weight: 600;
+    font-style: normal;
+    letter-spacing: 0.5px;
+}
+
+.shop_btn{
+    margin-top: 35px;
+}
+
+.clients{
+    width: 100%;
+    padding: 80px 0;
+    background: url("./img/image-1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #fff;
+    background-attachment: fixed;
+}
+
+.client{
+    text-align: center;
+}
+
+.client h1{
+    font-style: 45px;
+}
+
+.client p{
+    font-style: 18px;
+    font-weight: 400;
+    margin-top: 10px;
+}
+
+.prices{
+    width: 100%;
+    padding: 80px 0;
+}
+
+.price{
+    padding: 20px;
+    text-align: center;
+}
+
+.price_img{
+    width: 100%;
+}
+
+.price_img img{
+    width: 250px;
+}
+.price_heading{
+    margin-top: 20px;
+    font-size: 25px;
+}
+
+.price_text{
+    margin-top: 15px;
+    color: #888888;
+    font-size: 18px;
+    font-weight: 300;
+}
+
+.price_rs{
+    font-size: 30px;
+    margin-top: 15px;
+}
+
+
